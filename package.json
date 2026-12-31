@@ -58,7 +58,7 @@
     "cross-env": "^7.0.3",
     "csv-parse": "^7.0.2",
     "dompurify": "^3.5.0",
-    "glob": "^14.0.6",
+    "glob": "^15.0.14",
     "gray-matter": "^4.0.3",
     "husky": "^9.1.7",
     "isomorphic-dompurify": "^2.36.0",
